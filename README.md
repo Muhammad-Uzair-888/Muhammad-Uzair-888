@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="#mission-log"><img src="./quest-start.gif" alt="Start Adventure — explore my completed projects" width="260"></a>
+  <a href="https://muhammad-uzair-888.github.io/"><img src="./quest-start.gif" alt="Start Adventure — explore my completed projects" width="260"></a>
 </p>
 
 <p align="center">
