@@ -1,83 +1,136 @@
-<!-- Muhammad Uzair | GitHub Profile -->
+<!-- UZAIR QUEST | Original Retro Pixel RPG Profile
+     Phase 1: GitHub profile. Phase 2: playable portfolio.
+     Replace the #mission-log link on the Start Adventure graphic with
+     https://muhammad-uzair-888.github.io/ only after the site is live.
+-->
 
 <p align="center">
-  <img src="./profile-banner.png" alt="Muhammad Uzair — Game Programming, XR and Spatial Computing | Computer Science at NED University" width="100%">
+  <img src="./quest-hero.gif" alt="UZAIR QUEST — The Developer's Journey. Muhammad Uzair, game programming, XR and 3D, NED University Class of 2028. Animated mountain scene with adventurer and portal." width="100%">
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/muhammad-uzair888/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white"></a>
-  <a href="https://muhammad-uzair-works.itch.io/"><img alt="Play my games on itch.io" src="https://img.shields.io/badge/Game_Portfolio-FA5C5C?style=for-the-badge&amp;logo=itchdotio&amp;logoColor=white"></a>
-  <a href="https://www.artstation.com/uzair-art"><img alt="ArtStation" src="https://img.shields.io/badge/ArtStation-13AFF0?style=for-the-badge&amp;logo=artstation&amp;logoColor=white"></a>
+  <a href="#mission-log"><img src="./quest-start.gif" alt="Start Adventure — explore my completed projects" width="260"></a>
 </p>
-
----
-
-## About me
-
-I'm a Computer Science undergraduate at **NED University of Engineering & Technology (Class of 2028)**, based in Karachi, Pakistan.
-
-I build interactive games and 3D experiences using Unity and C#. My current interests include gameplay programming, immersive environments, XR, Computer Vision and Spatial Computing.
-
-I'm interested in applying interactive 3D technology beyond gaming, particularly in research and healthcare applications.
-
-## Technical stack
-
-<p>
-  <img alt="Unity" src="https://img.shields.io/badge/Unity-1E293B?style=for-the-badge&amp;logo=unity&amp;logoColor=white">
-  <img alt="C sharp" src="https://img.shields.io/badge/C%23-1E293B?style=for-the-badge&amp;logoColor=7DD3FC">
-  <img alt="Python" src="https://img.shields.io/badge/Python-1E293B?style=for-the-badge&amp;logo=python&amp;logoColor=7DD3FC">
-  <img alt="C plus plus" src="https://img.shields.io/badge/C%2B%2B-1E293B?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=7DD3FC">
-  <img alt="Godot" src="https://img.shields.io/badge/Godot-1E293B?style=for-the-badge&amp;logo=godotengine&amp;logoColor=7DD3FC">
-  <img alt="Git" src="https://img.shields.io/badge/Git-1E293B?style=for-the-badge&amp;logo=git&amp;logoColor=7DD3FC">
-  <img alt="OpenGL" src="https://img.shields.io/badge/OpenGL-1E293B?style=for-the-badge&amp;logo=opengl&amp;logoColor=7DD3FC">
-</p>
-
-## Featured projects
-
-<table width="100%">
-  <tr>
-    <td>
-      <img alt="Unity and C sharp" src="https://img.shields.io/badge/Unity_%C2%B7_C%23-0369A1?style=flat-square">
-      <h3>The Forgotten Temple</h3>
-      <p>A third-person 3D puzzle-adventure game where players explore an ancient temple, solve interactive puzzles and escape before time runs out.</p>
-      <p><b>Technical highlights:</b> Relic and lever puzzle systems, event-driven doors, guardian chase AI, timed escape sequence, gameplay UI and audio management.</p>
-      <p>
-        <a href="https://github.com/Muhammad-Uzair-888/Forgotten_Temple_Game"><img alt="View source code" src="https://img.shields.io/badge/Source_Code-1E293B?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
-        <a href="https://muhammad-uzair-works.itch.io/the-forgotten-temple"><img alt="Play The Forgotten Temple" src="https://img.shields.io/badge/Play_Game-0284C7?style=for-the-badge&amp;logo=itchdotio&amp;logoColor=white"></a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <img alt="Unity and C sharp" src="https://img.shields.io/badge/Unity_%C2%B7_C%23-0369A1?style=flat-square">
-      <h3>The Silent Exit</h3>
-      <p>A first-person psychological horror exploration game built around atmospheric environments, suspense and survival.</p>
-      <p><b>My contributions:</b> Team lead, game design, gameplay mechanics, level design, player and enemy movement, and sound effects.</p>
-      <p>
-        <a href="https://github.com/Muhammad-Uzair-888/The-Silent-Exit-Game"><img alt="View source code" src="https://img.shields.io/badge/Source_Code-1E293B?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
-        <a href="https://muhammad-uzair-works.itch.io/the-silent-exit"><img alt="Play The Silent Exit" src="https://img.shields.io/badge/Play_Game-0284C7?style=for-the-badge&amp;logo=itchdotio&amp;logoColor=white"></a>
-      </p>
-    </td>
-  </tr>
-</table>
-
-**More projects:** [Last Dragon Princess](https://muhammad-uzair-works.itch.io/lost-dragon-princess) · [View all playable games](https://muhammad-uzair-works.itch.io/)
-
-## Currently exploring
-
-<p>
-  <img alt="XR Development" src="https://img.shields.io/badge/XR_Development-312E81?style=flat-square">
-  <img alt="Computer Vision" src="https://img.shields.io/badge/Computer_Vision-312E81?style=flat-square">
-  <img alt="Gaussian Splatting" src="https://img.shields.io/badge/Gaussian_Splatting-312E81?style=flat-square">
-  <img alt="Spatial Computing" src="https://img.shields.io/badge/Spatial_Computing-312E81?style=flat-square">
-</p>
-
-I'm working towards a stronger foundation in computer graphics, programming and immersive technologies, with a long-term interest in XR and 3D computer vision research.
-
----
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/muhammad-uzair888/">Let's connect</a> &nbsp; · &nbsp;
-  <a href="https://muhammad-uzair-works.itch.io/">Explore my games</a> &nbsp; · &nbsp;
+  <b><a href="#player-profile">Player Profile</a></b> &nbsp;·&nbsp;
+  <b><a href="#skill-tree">Skill Tree</a></b> &nbsp;·&nbsp;
+  <b><a href="#mission-log">Missions</a></b> &nbsp;·&nbsp;
+  <b><a href="#achievement-hall">Achievements</a></b> &nbsp;·&nbsp;
+  <b><a href="#quest-board">Quest Board</a></b>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/muhammad-uzair888/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://muhammad-uzair-works.itch.io/">Play my games</a> &nbsp;·&nbsp;
+  <a href="https://www.artstation.com/uzair-art">ArtStation</a> &nbsp;·&nbsp;
   <a href="https://medium.com/@mohammad.uzair888">Medium</a>
+</p>
+
+---
+
+## Player Profile
+
+<img src="./quest-player.png" width="100%" alt="Player: Muhammad Uzair. Computer Science undergraduate, Gaming and Animation specialization, NED 2028, Karachi. 300 of 500 adventure XP from three published games.">
+
+I am a Computer Science undergraduate at **NED University of Engineering & Technology (Class of 2028)**, specializing in Gaming and Animation.
+
+I build interactive games and 3D experiences using Unity, C# and Godot. My long-term interests are **XR, Spatial Computing and Computer Vision**, especially research and healthcare applications.
+
+**Adventure XP:** 100 XP per published game. Three games are currently featured, for 300 XP. This is a personal project milestone tracker, not a measure of skill or GitHub's official statistics.
+
+## Skill Tree
+
+<img src="./quest-skill-tree.png" width="100%" alt="Skill tree: computer science foundations; Unity and C sharp project experience; Python, C plus plus and computer graphics developing; XR, Computer Vision and 3D Reconstruction future quests.">
+
+| Branch | Tools and technologies | Progress |
+| :--- | :--- | :--- |
+| Gameplay programming | Unity, C#, Godot, GDScript | Applied in projects |
+| Programming foundations | Python, C++, Git | Developing |
+| Computer graphics | OpenGL, 3D transforms, interactive scenes | Developing |
+| Spatial computing | XR, AR/VR | Next quest |
+| Computer vision | OpenCV, 3D reconstruction, Gaussian Splatting | Future learning |
+
+---
+
+## Mission Log
+
+### The Forgotten Temple
+
+<a href="https://muhammad-uzair-works.itch.io/the-forgotten-temple"><img src="./quest-temple.png" width="100%" alt="Mission cleared: The Forgotten Temple — Unity, C sharp, 3D puzzles. Original pixel-art temple illustration."></a>
+
+**Unity · C# · 3D Puzzle Adventure**
+
+A third-person game where players explore an ancient temple, match sacred relics, solve lever puzzles and escape before time runs out.
+
+- Interactive puzzle systems and event-driven doors
+- Guardian chase and catch detection
+- Timed escape sequence, gameplay HUD, pause menu and audio management
+
+[**Source code**](https://github.com/Muhammad-Uzair-888/Forgotten_Temple_Game) · [**Play game**](https://muhammad-uzair-works.itch.io/the-forgotten-temple)
+
+### The Silent Exit
+
+<a href="https://muhammad-uzair-works.itch.io/the-silent-exit"><img src="./quest-horror.png" width="100%" alt="Mission cleared: The Silent Exit — Unity, C sharp, horror. Original pixel-art corridor illustration."></a>
+
+**Unity · C# · First-Person Psychological Horror**
+
+A team-developed exploration game focused on atmosphere, suspense and survival.
+
+**My contributions:** Team leadership, game design, gameplay mechanics, level design, player and enemy movement, and sound effects.
+
+[**Source code**](https://github.com/Muhammad-Uzair-888/The-Silent-Exit-Game) · [**Play game**](https://muhammad-uzair-works.itch.io/the-silent-exit)
+
+### Last Dragon Princess
+
+<a href="https://muhammad-uzair-works.itch.io/lost-dragon-princess"><img src="./quest-dragon.png" width="100%" alt="Mission cleared: Last Dragon Princess — Godot, GDScript, 2D. Original pixel-art platformer illustration."></a>
+
+**Godot · GDScript · 2D Platformer**
+
+My first game in Godot: a retro platformer with collectables, obstacles, enemies and a glitchy world.
+
+[**Source code**](https://github.com/Muhammad-Uzair-888/Last_Dragon_Princess) · [**Play game**](https://muhammad-uzair-works.itch.io/lost-dragon-princess)
+
+> Mission artwork is original pixel-art illustration, not in-game screenshots. Actual gameplay and downloads are available on the linked project pages.
+
+[Explore all repositories](https://github.com/Muhammad-Uzair-888?tab=repositories) · [Explore my itch.io portfolio](https://muhammad-uzair-works.itch.io/)
+
+---
+
+## Achievement Hall
+
+<img src="./quest-achievements.png" width="100%" alt="Six achievements: Game Creator, NASA Space Apps participation, Team Lead, Aspire Leaders, Dev Weekends Fellowship, and PUAN Alumni.">
+
+| Milestone | Achievement unlocked |
+| :--- | :--- |
+| Game Creator | Published three playable games on itch.io |
+| NASA Space Apps | Participated in the Burning Activity Calendar team project |
+| Team Lead | Led the team behind The Silent Exit |
+| Aspire Leaders | Aspire Leaders Program participation |
+| Dev Fellow | Selected for Dev Weekends Fellowship 2026 |
+| PUAN Alumnus | English Access Microscholarship alumnus and PUAN member |
+
+## Quest Board
+
+**Main quest:** Build the foundations to transition from game programming into XR, Spatial Computing and 3D Computer Vision.
+
+- [ ] Complete a practical OpenCV project.
+- [ ] Create an XR application prototype.
+- [ ] Explore 3D reconstruction and Gaussian Splatting.
+- [ ] Contribute to an open-source project.
+- [ ] Build **UZAIR QUEST**, a playable 2.5D portfolio with Three.js.
+
+**Portal status:** The playable portfolio world is planned. For now, Start Adventure opens the project showcase above.
+
+---
+
+## Save Point
+
+<img src="./quest-save-point.gif" width="100%" alt="Animated pixel-art adventurer resting at a campfire. Build, learn, repeat. Next chapter loading.">
+
+<p align="center">
+  <b>Open to learning, collaborations and research-oriented opportunities.</b><br>
+  <a href="https://www.linkedin.com/in/muhammad-uzair888/">Connect on LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://muhammad-uzair-works.itch.io/">Visit my games</a> &nbsp;·&nbsp;
+  <a href="https://github.com/Muhammad-Uzair-888?tab=overview">Back to profile</a>
 </p>
