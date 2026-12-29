@@ -87,7 +87,6 @@ Alongside game development, I am developing an interest in Extended Reality (XR)
   <img src="https://img.shields.io/badge/Visual_Studio-5C2D91?style=flat-square&logoColor=white" alt="Visual Studio"/>
   <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite"/>
 </p>
----
 
 
 ## Selected Projects
