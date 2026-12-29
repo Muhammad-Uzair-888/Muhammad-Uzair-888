@@ -55,9 +55,6 @@ Alongside game development, I am developing an interest in Extended Reality (XR)
 | Human-Computer Interaction | Usable and intuitive immersive experiences |
 | Immersive Healthcare | Exploring XR applications in healthcare and medical education |
 | Real-Time Computer Graphics | Rendering, 3D environments and interactive simulations |
-
-These are my current research interests and learning directions, rather than completed research publications.
-
 ---
 
 ## Technical Toolkit
@@ -90,9 +87,6 @@ These are my current research interests and learning directions, rather than com
   <img src="https://img.shields.io/badge/Visual_Studio-5C2D91?style=flat-square&logoColor=white" alt="Visual Studio"/>
   <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite"/>
 </p>
-
-My experience with these technologies ranges from project-level application to foundational learning.
-
 ---
 
 
