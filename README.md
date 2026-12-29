@@ -232,21 +232,11 @@ A browser-based isometric environment that presents my education, technical skil
 
 ---
 
-## GitHub Statistics
+## GitHub Activity
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Muhammad-Uzair-888&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub statistics"/>
-
-<img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=Muhammad-Uzair-888&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak"/>
-
-<br/>
-
-<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Muhammad-Uzair-888&layout=compact&theme=github_dark&hide_border=true" alt="Most used repository languages"/>
-
-<br/>
-
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Muhammad-Uzair-888&theme=github-compact&hide_border=true&area=true" alt="GitHub contribution activity graph"/>
+<img width="65%" src="https://github-readme-streak-stats.herokuapp.com/?user=Muhammad-Uzair-888&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak"/>
 
 </div>
 
