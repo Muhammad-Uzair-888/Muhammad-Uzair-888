@@ -21,9 +21,6 @@
 <a href="https://muhammad-uzair-works.itch.io/">
   <img src="https://img.shields.io/badge/itch.io-FA5C5C?style=flat-square&logo=itchdotio&logoColor=white" alt="itch.io"/>
 </a>
-<a href="https://www.artstation.com/uzair-art">
-  <img src="https://img.shields.io/badge/ArtStation-13AFF0?style=flat-square&logo=artstation&logoColor=white" alt="ArtStation"/>
-</a>
 <a href="https://medium.com/@mohammad.uzair888">
   <img src="https://img.shields.io/badge/Medium-121212?style=flat-square&logo=medium&logoColor=white" alt="Medium"/>
 </a>
@@ -98,125 +95,22 @@ My experience with these technologies ranges from project-level application to f
 
 ---
 
+
 ## Selected Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+| Project | Description | Tech Stack |
+| :--- | :--- | :--- |
+| [The Forgotten Temple](https://github.com/Muhammad-Uzair-888/Forgotten_Temple_Game) | A 3D adventure featuring environmental puzzles, a guardian chase and a timed escape. | Unity, C# |
+| [The Silent Exit](https://github.com/Muhammad-Uzair-888/The-Silent-Exit-Game) | A team-developed psychological horror game focused on exploration, suspense and survival. | Unity, C# |
+| [Last Dragon Princess](https://github.com/Muhammad-Uzair-888/Last_Dragon_Princess) | A retro 2D platformer featuring collectibles, enemies and obstacles. | Godot, GDScript |
+| [UZAIR QUEST](https://muhammad-uzair-888.github.io/) | An interactive isometric portfolio featuring an explorable 3D world and responsive controls. | Three.js, JavaScript, Vite |
 
-### The Forgotten Temple
-
-<a href="https://muhammad-uzair-works.itch.io/the-forgotten-temple">
-  <img width="100%" src="https://muhammad-uzair-888.github.io/assets/projects/quest-temple.png" alt="The Forgotten Temple project illustration"/>
-</a>
-
-**3D Exploration & Puzzle Game**
-
-A third-person adventure involving sacred relics, environmental puzzles, a guardian chase and a timed escape sequence.
-
-**My Contributions:**
-- Gameplay programming
-- Puzzle and interaction systems
-- Enemy chase mechanics
-- UI and audio management
-
-`Unity` `C#` `3D Game Development`
-
-[Source Code](https://github.com/Muhammad-Uzair-888/Forgotten_Temple_Game) · [Play Game](https://muhammad-uzair-works.itch.io/the-forgotten-temple)
-
-</td>
-<td width="50%" valign="top">
-
-### The Silent Exit
-
-<a href="https://muhammad-uzair-works.itch.io/the-silent-exit">
-  <img width="100%" src="https://muhammad-uzair-888.github.io/assets/projects/quest-horror.png" alt="The Silent Exit project illustration"/>
-</a>
-
-**First-Person Psychological Horror**
-
-A team-developed exploration game focused on suspense, atmosphere and survival.
-
-**My Contributions:**
-- Team leadership
-- Game and level design
-- Player and enemy movement
-- Sound effects
-
-`Unity` `C#` `Level Design`
-
-[Source Code](https://github.com/Muhammad-Uzair-888/The-Silent-Exit-Game) · [Play Game](https://muhammad-uzair-works.itch.io/the-silent-exit)
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### Last Dragon Princess
-
-<a href="https://muhammad-uzair-works.itch.io/lost-dragon-princess">
-  <img width="100%" src="https://muhammad-uzair-888.github.io/assets/projects/quest-dragon.png" alt="Last Dragon Princess project illustration"/>
-</a>
-
-**2D Platformer**
-
-My introductory Godot project exploring platforming mechanics, collectibles, obstacles and enemies.
-
-**Learning Outcomes:**
-- Godot scene structure
-- GDScript fundamentals
-- 2D gameplay programming
-- Basic game interactions
-
-`Godot` `GDScript` `2D Development`
-
-[Source Code](https://github.com/Muhammad-Uzair-888/Last_Dragon_Princess) · [Play Game](https://muhammad-uzair-works.itch.io/lost-dragon-princess)
-
-</td>
-<td width="50%" valign="top">
-
-### UZAIR QUEST
-
-<a href="https://muhammad-uzair-888.github.io/">
-  <img width="100%" src="https://muhammad-uzair-888.github.io/assets/projects/world-map.png" alt="UZAIR QUEST world map"/>
-</a>
-
-**Interactive 2.5D Developer Portfolio**
-
-A browser-based isometric environment that presents my education, technical skills and projects through interactive exploration.
-
-**Features:**
-- Three.js rendering
-- Interactive 3D environment
-- Desktop and mobile controls
-- Dedicated quick portfolio mode
-
-`Three.js` `JavaScript` `Vite`
-
-[Source Code](https://github.com/Muhammad-Uzair-888/muhammad-uzair-888.github.io) · [Live Website](https://muhammad-uzair-888.github.io/)
-
-</td>
-</tr>
-</table>
-
-<sub>Game thumbnails are illustrative project artwork. Visit the individual game pages for gameplay media and downloads.</sub>
-
-<div align="center">
-
-[View All Repositories](https://github.com/Muhammad-Uzair-888?tab=repositories) · [View All Published Games](https://muhammad-uzair-works.itch.io/)
-
-</div>
-
----
 
 ## Experience & Professional Development
 
 | Program / Experience | Description |
 | :--- | :--- |
-| Dev Weekends Fellowship 2026 | Selected fellow — programming, problem-solving and technical development |
 | NASA Space Apps Challenge | Collaborative hackathon project involving satellite data analysis |
-| Aspire Leaders Program | Leadership and professional development program |
 | Impact Forge Hackathon | Contributed to the design, documentation and presentation of FlowMem |
 | English Access Microscholarship | Program alumnus and Pakistan-U.S. Alumni Network member |
 
