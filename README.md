@@ -104,7 +104,7 @@ spatial computing and immersive healthcare applications.
 | CALICO Fall 2026 | Bronze Brick Award — ranked 47th out of 107 teams in Pakistan. | [View Certificate](assets/credentials/calico.webp) |
 | NASA Space Apps Challenge | Collaborated on a satellite data analysis project. | [View Certificate](assets/credentials/nasa-space-apps.webp) |
 | Impact Forge Hackathon | Contributed to the design and presentation of FlowMem. | [View Certificate](assets/credentials/impact-forge.webp) |
-| English Access Microscholarship | Completed a two-year U.S.-funded English language and leadership development program; PUAN alumnus. | [About the Program](https://exchanges.state.gov/non-us/program/english-access-microscholarship-program) |
+| English Access Microscholarship | Completed a two-year U.S.-funded English language and leadership development program; PUAN alumnus. | [About the Program](https://puan.pk/tag/english-access-microscholarship-program/) |
 ---
 
 ## Currently Working On
