@@ -10,7 +10,7 @@
 **Game Developer · Aspiring XR Researcher**
 
 <a href="https://muhammad-uzair-888.github.io/">
-  <img src="https://img.shields.io/badge/Explore_My_Interactive_Portfolio-24506C?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Interactive Portfolio"/>
+  <img src="https://img.shields.io/badge/%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80Explore_My_Interactive_Portfolio%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80-24506C?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Interactive Portfolio"/>
 </a>
 
 <br/>
