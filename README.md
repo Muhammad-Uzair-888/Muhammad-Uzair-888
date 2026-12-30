@@ -61,11 +61,8 @@ spatial computing and immersive healthcare applications.
 
 <p>
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"/>
-  <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C#"/>
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=unity&logoColor=white" alt="C#"/>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/GDScript-478CBF?style=flat-square&logo=godotengine&logoColor=white" alt="GDScript"/>
-</p>
 
 ### Game Development & Graphics
 
@@ -91,19 +88,22 @@ spatial computing and immersive healthcare applications.
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| [The Forgotten Temple](https://github.com/Muhammad-Uzair-888/Forgotten_Temple_Game) | A 3D adventure featuring environmental puzzles, a guardian chase and a timed escape. | Unity, C# |
+| [The Forgotten Temple](https://github.com/Muhammad-Uzair-888/Forgotten_Temple_Game) | A 3D adventure featuring environmental puzzles, a guardian chase and a timed escape. | Unity, C#, Customized Free Assets with proper dependencies |
 | [The Silent Exit](https://github.com/Muhammad-Uzair-888/The-Silent-Exit-Game) | A team-developed psychological horror game focused on exploration, suspense and survival. | Unity, C# |
 | [Last Dragon Princess](https://github.com/Muhammad-Uzair-888/Last_Dragon_Princess) | A retro 2D platformer featuring collectibles, enemies and obstacles. | Godot, GDScript |
 | [UZAIR QUEST](https://muhammad-uzair-888.github.io/) | An interactive isometric portfolio featuring an explorable 3D world and responsive controls. | Three.js, JavaScript, Vite |
+
 
 
 ## Experience & Professional Development
 
 | Program / Experience | Description |
 | :--- | :--- |
-| NASA Space Apps Challenge | Collaborative hackathon project involving satellite data analysis |
-| Impact Forge Hackathon | Contributed to the design, documentation and presentation of FlowMem |
-| English Access Microscholarship | Program alumnus and Pakistan-U.S. Alumni Network member |
+| MITIT Programming Contest 2026 | Secured 52nd position on the leaderboard with Team CodersCrew, solving three problems with full scores. |
+| CALICO Fall 2026 | Earned the Bronze Brick Award with Team zHackers, ranking 47th out of 107 teams in Pakistan. |
+| NASA Space Apps Challenge | Collaborated on a satellite data analysis project. |
+| Impact Forge Hackathon | Contributed to the design, documentation and presentation of FlowMem. |
+| English Access Microscholarship | Program alumnus and Pakistan-U.S. Alumni Network member. |
 
 ---
 
@@ -112,7 +112,6 @@ spatial computing and immersive healthcare applications.
 - Strengthening my C# and Unity development skills.
 - Improving programming and problem-solving foundations.
 - Learning the fundamentals of extended reality and immersive applications.
-- Building a stronger portfolio through practical projects.
 - Exploring research internships and collaboration opportunities.
 
 ---
