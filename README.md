@@ -31,18 +31,16 @@
 
 ## About Me
 
-I'm a Computer Science undergraduate specializing in Gaming and Animation at NED University of Engineering & Technology, Karachi, Pakistan.
+I'm a Computer Science undergraduate at NED University of
+Engineering & Technology, specializing in Gaming and Animation.
 
-My experience includes developing interactive games, implementing gameplay systems, designing levels and collaborating on technical projects.
+I build interactive games and real-time 3D experiences using Unity,
+C# and Godot. My long-term interests lie in extended reality,
+spatial computing and immersive healthcare applications.
 
-Alongside game development, I am developing an interest in Extended Reality (XR), spatial computing and immersive technologies, particularly their potential applications in healthcare.
-
-- **Education:** BS Computer Science — Gaming & Animation
-- **University:** NED University of Engineering & Technology
-- **Expected Graduation:** 2028
-- **Current Focus:** Game development, programming and XR foundations
-- **Long-term Goal:** Research and development in immersive technologies
-- **Open to:** Research internships, technical collaborations and learning opportunities
+- Currently developing my Unity and XR foundations.
+- Interested in research internships and technical collaborations.
+- Based in Karachi, Pakistan.
 
 ---
 
