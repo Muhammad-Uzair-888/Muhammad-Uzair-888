@@ -101,9 +101,9 @@ spatial computing and immersive healthcare applications.
 | Program / Experience | Description | Credential |
 | :--- | :--- | :---: |
 | MITIT Programming Contest 2026 | Secured 52nd position with Team CodersCrew, solving three problems with full scores. | [Leaderboard](assets/credentials/mitit.webp) |
-| CALICO Fall 2026 | Bronze Brick Award — ranked 47th out of 107 teams in Pakistan. | [Certificate](assets/credentials/calico.pdf) |
-| NASA Space Apps Challenge | Collaborated on a satellite data analysis project. | [Certificate](assets/credentials/nasa-space-apps.pdf) |
-| Impact Forge Hackathon | Contributed to the design and presentation of FlowMem. | [Certificate](assets/credentials/impact-forge.pdf) |
+[View Certificate](https://raw.githubusercontent.com/Muhammad-Uzair-888/Muhammad-Uzair-888/main/assets/credentials/calico.webp)
+[View Certificate](https://raw.githubusercontent.com/Muhammad-Uzair-888/Muhammad-Uzair-888/main/assets/credentials/nasa-space-apps.webp)
+[View Certificate](https://raw.githubusercontent.com/Muhammad-Uzair-888/Muhammad-Uzair-888/main/assets/credentials/impact-forge.webp)
 | English Access Microscholarship | Completed a two-year U.S.-funded English language and leadership development program; PUAN alumnus. | [About the Program](https://exchanges.state.gov/non-us/program/english-access-microscholarship-program) |
 ---
 
